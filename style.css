@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: "Noto Sans Khmer", sans-serif;
+  background: #f4f4f4;
+  font-size: 14px;
+}
+
+/* Top area */
+.top {
+  position: sticky;
+  top: 0;
+  background: #2c3e50;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#search {
+  width: 70%;
+  margin: auto;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+#excelFile {
+  width: 90%;
+  margin: auto;
+}
+
+/* Header row */
+.header-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 2fr 1fr;
+  background: #ddd;
+  padding: 8px;
+  font-weight: bold;
+  position: sticky;
+  top: 86px;
+  z-index: 10;
+}
+
+/* Data rows */
+.row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 2fr 1fr;
+  background: white;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}

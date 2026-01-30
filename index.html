@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="manifest" href="manifest.json">
+
+  <meta charset="UTF-8" />
+  <title>Mobile Excel Viewer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Khmer font -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer&display=swap" rel="stylesheet">
+
+  <!-- Style -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Excel reader -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+</head>
+
+<body>
+
+  <!-- TOP CONTROLS -->
+  <div class="top">
+    <input id="search" type="text" placeholder="ស្វែងរក / Search">
+    <input id="excelFile" type="file" accept=".xls,.xlsx,.xlsm">
+  </div>
+<div id="totals">
+  <div>ភ្ញៀវសរុប: <span id="totalCount">0</span></div>
+  <div>ទឹកប្រាក់រៀលសរុប: <span id="totalRiel">0</span></div>
+  <div>ទឹកប្រាក់ដុល្លារសរុប: <span id="totalDollar">0</span></div>
+</div>
+  <!-- TABLE HEADER -->
+  <div class="header-row">
+    <span>ល.រ</span>
+    <span>ឈ្មោះ</span>
+    <span>មកពី</span>
+    <span>ចំនួនទឹកប្រាក់</span>
+    <span>ប្រភេទរូបបិយប័ណ្ណ</span>
+  </div>
+
+
+  <!-- DATA LIST -->
+  <div id="list"></div>
+
+  <script src="app.js"></script>
+</body>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+
+</html>
